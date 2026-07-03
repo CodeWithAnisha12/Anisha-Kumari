@@ -1,3 +1,10 @@
+👋 Hi, I'm Anisha Kumari
+
+🎓 Final-Year AIML Student
+
+💻 Aspiring Data Analyst skilled in Python, SQL, Excel, and Power BI.
+
+🚀 Passionate about Data Analytics, AI, and building impactful solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/anisha-kumari-5a2095351) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Anisha Kumari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anishakumari9503@gmail.com) 
@@ -11,9 +18,6 @@
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=CodeWithAnisha12&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=CodeWithAnisha12&limit=5&theme=dark&combine_all_yearly_contributions=true)
